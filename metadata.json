@@ -1,0 +1,6 @@
+{
+  "name": "COPG — Android Spoofing & Privacy Manager",
+  "description": "Unified COPG and COPG Next WebUI clone with per-app device, CPU, GPU, location spoofing, privacy hiding, global hooks, and light/black themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
